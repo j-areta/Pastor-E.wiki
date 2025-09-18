@@ -1,0 +1,1 @@
+Detalles de los componentes que forman al sistema.
